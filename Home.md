@@ -30,8 +30,8 @@
 ![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/IMG11.PNG)
 ### Specchiare la metà di paletta modellata fino a questo punto, ottenendo così la paletta completa
 ![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/IMG12.PNG)
-### Generare la facciata di chiusura dell’elemento estruso nella parte inferiore della paletta e connettere gli edge  
-
+### Generare la facciata di chiusura dell’elemento estruso nella parte inferiore della paletta e connettere gli edge
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/IMG13.PNG)
 ### Modellare la parte superiore della paletta, spostando i diversi segmenti che costituiscono i loops superiori, in modo tale da formare una leggera conca. Inoltre, aggiungere nuovi loops vicino ai bordi del solido che devono rimanere retti
 ![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/IMG14.PNG)
 
