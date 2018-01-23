@@ -18,10 +18,17 @@
 ### Generare la leggera conca presente nella parte superiore della paletta, selezionando i vertici interni e spostandoli leggermente rispetto al livello dei vertici più esterni
 
 ## MODELLAZIONE MANICO
-### Generare un cilindro da 6 lati e rimuovere il relativo spessore per ottenere un esagono
-### Estendere con Scale+Shift gli spigoli dell'esagono
-### Allineare due degli spigoli estesi precedentemente ed estenderli nuovamente in modo da creare la lunghezza del manico
-### Estendere nuovamente e scalare gli stessi spigoli di cui al punto precedente, generando la parte del manico che si congiunge con la paletta
+### Generare un cilindro da 6 lati e rimuovere il relativo spessore per ottenere un esagono. Estendere con Scale+Shift gli spigoli ed allinearne due
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/manico1.PNG)
+### Estenderli nuovamente in modo da creare la lunghezza del manico
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/manico2.PNG)
+### Estenderli nuovamente e scalarli, generando la parte del manico che si congiunge con la paletta
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/manico3.PNG)
 ### Generare lo spessore del manico con il comando Shell
-### Scalare anche in altezza la parte del manico che si congiunge con la paletta
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/manico4.PNG)
+### Scalare in altezza i loop che costituiscono la parte del manico che si congiunge con la paletta
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/manico5.PNG)
 ### Generare una leggera conca presente sulla facciata superiore e inferiore del manico, selezionando i vertici e spostandoli leggermente rispetto al livello dei vertici più esterni
+![](https://github.com/ariannalottaroli/labmod17_ex1/blob/master/img/tutorial/manico6.PNG)
+### Predisporre due Iterations di Turbosmooth
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex1/master/img/tutorial/manico7.PNG)
